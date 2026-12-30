@@ -1,34 +1,37 @@
 # Hi, I'm Rashid Latif 👋
 
-**Linux VPS Administrator | Docker Compose, Nginx/Caddy & Self-Hosted Infrastructure**
+**AI Graduate | Systems Administrator (Mountain Tech) → DevOps / Cloud / MLOps (2027–2028 Track)**
 
-I help founders, developers, and small businesses deploy, harden, and maintain reliable Linux servers—without bloated cloud bills or broken deployments.
-
----
-
-### What I Build & Fix
-* **Dockerized Web App Deployments:** Production-ready `docker-compose` setups for Node, Python, PHP, and full-stack apps with zero-downtime updates.
-* **Self-Hosted Business Tools:** Deploying and securing **n8n**, **Uptime Kuma**, **Vaultwarden**, and **Nextcloud** on your own VPS.
-* **Reverse Proxies & SSL:** Clean **Nginx** and **Caddy** configurations with automated Let's Encrypt HTTPS renewals.
-* **VPS Hardening & Backups:** SSH key-only access, `ufw` + `DOCKER-USER` firewall rules, fail2ban, and automated nightly volume/database backups.
+Building practical Linux, networking, IAM, and automation fundamentals on the job—and earning every DevOps, container, IaC, and CI/CD layer from scratch without shortcuts.
 
 ---
 
-### Core Stack
-* **OS & Servers:** Ubuntu LTS, Debian, DigitalOcean, Hetzner, AWS EC2, Contabo
-* **Containers & Networking:** Docker Engine, Docker Compose, Nginx, Caddy, Cloudflare DNS
-* **Automation & Security:** Bash scripting, Cron, UFW/iptables, Let's Encrypt, Uptime Kuma
+### Current Baseline (Honest Scope)
+- **Systems & Endpoints:** Windows 11/Server troubleshooting, PowerShell diagnostics, Ubuntu VMs, VirtualBox/WSL2, Spiceworks, Jira.
+- **Networking & Security:** UniFi gateways/switches/APs, VPNs (WireGuard, OpenVPN, GoodAccess), subnetting/DNS troubleshooting, firewall/routing fundamentals.
+- **Identity & Integrations:** Google Workspace, MFA, GCPW, Google Vault, OAuth/SMTP flows, endpoint agents, and AI/MCP tooling exposure.
+- **Containers & Runtimes (In Progress):** Docker/Compose environment exposure; building CLI-first fluency alongside the Coursera/KodeKloud DevOps Prerequisite track.
 
 ---
 
-### Featured Reference Architectures
-*(Coming this week — active production templates with sanitized configs and architecture diagrams)*
-1. **Self-Hosted n8n + Uptime Kuma Stack** — Hardened Ubuntu VPS with HTTPS & automated backups.
-2. **Full-Stack App + PostgreSQL Production Stack** — Isolated Docker networks, reverse proxy & nightly DB dumps.
-3. **Ubuntu 24.04 VPS Hardening Baseline** — Repeatable security & firewall setup script.
+### 2-Year Learning & Build Plan (2027–2028)
+- **Year 1 (2027 — Core Delivery & Reliability):**
+  - Finish Linux, networking, DNS, and build/packaging fundamentals (Java JARs, Node/npm, Python/pip).
+  - Practice CLI-only Dockerfiles, non-root containers, Compose stacks, reverse proxies, and repeatable troubleshooting.
+  - Automate recurring sysadmin checks (Bash/Python) and build Terraform + GitHub Actions + Kubernetes/monitoring fundamentals as earned.
+- **Year 2 (2028 — Depth & AI Leverage):**
+  - Production Kubernetes operations, observability/SLOs, and security hardening.
+  - Bridge AI degree + real infrastructure work toward MLOps / AI infrastructure workflows.
+
+---
+
+### Proof of Work (No Unbuilt Claims)
+- **Daily Log (`devops-journal` — private until sanitized):** Dated terminal notes, root-cause fixes, and Sunday re-tests starting January 2027 (no backfilled or AI-pasted repos).
+- **Public Artifacts:** Added only after building from blank files, breaking and fixing them myself, and verifying from the CLI.
 
 ---
 
 ### Get in Touch
-* **Email:** rashidlateef.ai@gmail.com
-* **Available for:** Scoped server setups, migrations, Docker deployments, and troubleshooting.
+- **Email:** rashidlateef.ai@gmail.com
+- **Focus:** Infrastructure/sysadmin foundations, Linux/network diagnostics, and entry-level DevOps/Cloud/MLOps growth.
+```[cite: 2]
