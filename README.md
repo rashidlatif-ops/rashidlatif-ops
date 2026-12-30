@@ -34,4 +34,3 @@ Building practical Linux, networking, IAM, and automation fundamentals on the jo
 ### Get in Touch
 - **Email:** rashidlateef.ai@gmail.com
 - **Focus:** Infrastructure/sysadmin foundations, Linux/network diagnostics, and entry-level DevOps/Cloud/MLOps growth.
-```[cite: 2]
