@@ -1,4 +1,4 @@
-# Hi, I'm Rashid Latif 👋
+# Hi, I'm Rashid Latif 
 
 **AI Graduate | Systems Administrator (Mountain Tech) → DevOps / Cloud / MLOps (2027–2028 Track)**
 
